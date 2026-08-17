@@ -1,22 +1,197 @@
-# Hivata Health – Terms and Conditions
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hivata Health – Terms and Conditions</title>
+<style>
+  :root {
+    --ink: #171717;
+    --muted: #525252;
+    --rule: #e5e5e5;
+    --accent: #783b74;
+    --note-bg: #f8f5f8;
+    --bg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ededed;
+      --muted: #a3a3a3;
+      --rule: #333333;
+      --accent: #c99ec5;
+      --note-bg: #241f24;
+      --bg: #121212;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.01em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.75rem 0 .75rem;
+    padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  }
+  p, li { color: var(--ink); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .lede { color: var(--muted); }
+  .callout {
+    background: var(--note-bg);
+    border-left: 3px solid var(--accent);
+    padding: .9rem 1.1rem;
+    margin: 1.25rem 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .callout p { margin: .4rem 0; }
+  address { font-style: normal; color: var(--muted); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
 
-Last updated: June 2026
+<h1>Hivata Health – Terms and Conditions</h1>
+<p class="meta"><strong>Effective date:</strong> August 17, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> August 17, 2026</p>
 
-By using Hivata Health, you agree to the following terms:
+<p>These Terms govern your use of the Hivata Health application, operated by
+<strong>Health Ecosystem PBC</strong>, a Florida public benefit corporation located at
+7533 Trillium Blvd, Sarasota, Florida 34241, United States (“Hivata,” “we,” “us”).</p>
 
-1. **Data Use**: Hivata Health accesses your health records solely to display 
-   and organize your personal health information. Your data is never sold or 
-   shared with third parties without your explicit consent.
+<p class="lede">By creating an account or using Hivata Health, you agree to these Terms. If
+you do not agree, please do not use the application.</p>
 
-2. **FHIR Data Access**: You authorize Hivata Health to read health records 
-   from connected healthcare providers via FHIR APIs (e.g., Epic) on your behalf.
+<div class="callout">
+  <p><strong>Hivata Health is not a medical device and does not provide medical advice,
+  diagnosis, or treatment.</strong> It organizes health information you choose to bring
+  into it. Always consult a qualified health professional about your care.</p>
+  <p><strong>If you are experiencing a medical emergency, call 911 or your local emergency
+  number.</strong> Do not use Hivata Health to seek emergency assistance.</p>
+</div>
 
-3. **No Medical Advice**: This app does not provide medical advice, diagnosis, 
-   or treatment recommendations.
+<h2>1. Who may use Hivata Health</h2>
+<p>You must be at least 18 years old to create an account. You may use Hivata Health to
+manage your own health information, or the health information of someone for whom you are
+a legally authorized representative or caregiver. You are responsible for having the
+authority to access any record you connect.</p>
 
-4. **Data Security**: Your data is encrypted in transit and at rest.
+<h2>2. What Hivata Health does</h2>
+<p>Hivata Health retrieves health records you authorize, organizes them into a single
+record, and generates summaries and appointment preparation materials. It is an
+informational and organizational tool. It is not a substitute for professional medical
+judgment, and it does not monitor your health or alert anyone on your behalf.</p>
 
-5. **Revocation**: You may revoke access at any time through your healthcare 
-   provider's patient portal.
+<h2>3. Your account</h2>
+<p>You are responsible for maintaining the confidentiality of your account credentials and
+for activity that occurs under your account. Notify us promptly at
+<a href="mailto:contact@hivatahealth.com">contact@hivatahealth.com</a> if you believe your
+account has been compromised.</p>
 
-For questions: contact@hivatahealth.com
+<h2>4. Connecting your health records</h2>
+<p>You authorize Hivata Health to read health records on your behalf from the sources you
+explicitly connect, including Apple Health, health systems reached through FHIR APIs
+(such as Epic / MyChart), and health insurers reached through Patient Access APIs.</p>
+<ul>
+  <li>Nothing is retrieved until you complete a consent screen identifying the source and
+      listing the categories of information to be retrieved.</li>
+  <li>You sign in directly with the health system or insurer.
+      <strong>We never see or store those usernames or passwords.</strong></li>
+  <li>Access credentials are stored securely on your device and are removed when you
+      disconnect or sign out.</li>
+</ul>
+
+<h2>5. Revoking access</h2>
+<p>You may disconnect any source at any time from within Hivata Health, which stops future
+retrieval. You may also revoke Hivata's access directly through your health system's or
+insurer's patient portal. To delete your account and the information we hold, contact
+<a href="mailto:contact@hivatahealth.com">contact@hivatahealth.com</a> — see our
+<a href="privacy.html">Privacy Policy</a> for how deletion is handled.</p>
+
+<h2>6. AI-generated content</h2>
+<p>Hivata Health uses artificial intelligence to generate summaries, narratives, and
+appointment preparation materials. AI output may be incomplete, outdated, or incorrect,
+and may omit clinically significant information. <strong>Treat it as a starting point for a
+conversation with your clinician, never as a conclusion.</strong> You are responsible for
+verifying anything you rely on.</p>
+
+<h2>7. Your information</h2>
+<p>Your health information remains yours. We access it solely to display and organize your
+personal health record and to provide the features described above.
+<strong>We do not sell your personal or health information, and we do not share it with
+third parties for advertising.</strong> Our full practices, including the service providers
+who process data on our behalf, are described in our
+<a href="privacy.html">Privacy Policy</a>, which forms part of these Terms.</p>
+
+<h2>8. Acceptable use</h2>
+<p>You agree not to:</p>
+<ul>
+  <li>Access health records you are not authorized to access.</li>
+  <li>Attempt to disrupt, reverse engineer, or gain unauthorized access to the service or
+      its underlying systems.</li>
+  <li>Use the service to violate any law or the terms of any connected health system or
+      insurer.</li>
+  <li>Resell, redistribute, or commercially exploit the service or its output.</li>
+</ul>
+
+<h2>9. Security</h2>
+<p>Your data is encrypted in transit and at rest, access is authenticated on every request,
+and records are scoped to your account. No system is perfectly secure, and we do not
+claim otherwise.</p>
+
+<h2>10. Availability and changes to the service</h2>
+<p>We may modify, suspend, or discontinue any part of Hivata Health at any time. We may
+also impose limits on certain features. We will give reasonable notice of material changes
+that affect your ability to access your information.</p>
+
+<h2>11. Disclaimers</h2>
+<p>Hivata Health is provided “as is” and “as available,” without warranties of any kind,
+express or implied, including any implied warranties of merchantability, fitness for a
+particular purpose, accuracy, or non-infringement. We do not warrant that health records
+retrieved from third-party systems are complete, accurate, or current — those records are
+maintained by the source, not by us.</p>
+
+<h2>12. Limitation of liability</h2>
+<p>To the maximum extent permitted by law, Health Ecosystem PBC will not be liable for any
+indirect, incidental, special, consequential, or punitive damages, or for any loss of
+data, profits, or goodwill, arising out of your use of Hivata Health. Our total liability
+for any claim relating to the service will not exceed one hundred U.S. dollars
+(US $100.00) or the amount you paid us in the twelve months before the claim, whichever is
+greater.</p>
+<p>Some jurisdictions do not allow certain limitations, so parts of this section may not
+apply to you.</p>
+
+<h2>13. Governing law</h2>
+<p>These Terms are governed by the laws of the State of Florida, without regard to its
+conflict-of-laws rules. Any dispute will be brought in the state or federal courts located
+in Florida, and you consent to their jurisdiction.</p>
+
+<h2>14. Changes to these Terms</h2>
+<p>We may update these Terms from time to time. We will post the updated version at this
+address with a revised “Last updated” date, and for material changes we will notify you in
+the app or by email before they take effect. Continued use after the effective date means
+you accept the updated Terms.</p>
+
+<h2>15. Contact</h2>
+<address>
+  <strong>Health Ecosystem PBC</strong><br>
+  7533 Trillium Blvd<br>
+  Sarasota, Florida 34241<br>
+  United States<br><br>
+  <a href="mailto:contact@hivatahealth.com">contact@hivatahealth.com</a>
+</address>
+
+<footer>
+  <p>See also the <a href="privacy.html">Hivata Health Privacy Policy</a>.</p>
+</footer>
+
+</main>
+</body>
+</html>
