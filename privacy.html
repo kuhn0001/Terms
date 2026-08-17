@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hivata Health – Privacy Policy</title>
+<style>
+  :root {
+    --ink: #171717;
+    --muted: #525252;
+    --rule: #e5e5e5;
+    --accent: #783b74;
+    --note-bg: #f8f5f8;
+    --bg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ededed;
+      --muted: #a3a3a3;
+      --rule: #333333;
+      --accent: #c99ec5;
+      --note-bg: #241f24;
+      --bg: #121212;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.01em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.75rem 0 .75rem;
+    padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .lede { color: var(--muted); }
+  .callout {
+    background: var(--note-bg);
+    border-left: 3px solid var(--accent);
+    padding: .9rem 1.1rem;
+    margin: 1.25rem 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .callout p { margin: .4rem 0; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 600; }
+  address { font-style: normal; color: var(--muted); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Hivata Health – Privacy Policy</h1>
+<p class="meta"><strong>Effective date:</strong> August 17, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> August 17, 2026</p>
+
+<p>Hivata Health is operated by <strong>Health Ecosystem PBC</strong>, a Florida public
+benefit corporation located at 7533 Trillium Blvd, Sarasota, Florida 34241, United States.</p>
+
+<p class="lede">This policy explains what health and personal information the Hivata Health
+application collects, why we collect it, who we share it with, and the choices you have.
+We have written it in plain language, because a privacy policy you cannot understand is
+not meaningful consent.</p>
+
+<h2>1. The short version</h2>
+<ul>
+  <li>You choose which health records to bring into Hivata. Nothing is retrieved from a
+      health system or insurer until you connect it and agree to a consent screen naming
+      the source and listing what will be retrieved.</li>
+  <li><strong>We do not sell your personal or health information, and we do not share it
+      for advertising.</strong></li>
+  <li>Your data is stored in the United States.</li>
+  <li>We use artificial intelligence to generate summaries and appointment preparation
+      materials, which means your health information is processed by an AI service
+      provider under contract to us. See Section 6.</li>
+  <li>You can disconnect any source or delete your account at any time.</li>
+</ul>
+
+<h2>2. An important note about HIPAA</h2>
+<p>You may assume that any app holding your medical records is covered by HIPAA. Usually
+it is not, and we would rather tell you plainly than let you assume otherwise.</p>
+
+<p>HIPAA governs health care providers, health plans, and their business associates. When
+<em>you</em> direct your provider or insurer to send records to an app you chose, that app
+generally does not become a HIPAA-covered entity, and Hivata does not act as one for the
+data you bring in yourself.</p>
+
+<p>What that means in practice:</p>
+<ul>
+  <li>Your provider or insurer remains covered by HIPAA for the copy of the record they hold.</li>
+  <li>Hivata is regulated primarily by the Federal Trade Commission, including the
+      <strong>FTC Health Breach Notification Rule</strong>, which requires us to notify you
+      and the FTC if your identifiable health information is breached. See Section 10.</li>
+  <li>We apply security practices modeled on the HIPAA Security Rule regardless, because
+      the sensitivity of the data does not depend on which statute names it.</li>
+</ul>
+
+<h2>3. Information we collect</h2>
+
+<h3>Information you give us directly</h3>
+<ul>
+  <li><strong>Account and identity:</strong> your name, email address, and phone number.</li>
+  <li><strong>Health information you enter:</strong> conditions and diagnoses you tell us
+      about, answers to follow-up questions we ask to refine them, reasons for upcoming
+      visits, and notes you add.</li>
+  <li><strong>Documents you upload:</strong> files and images you attach to your record.</li>
+</ul>
+
+<h3>Health records you connect</h3>
+<p>Only after you complete a consent screen naming the source:</p>
+<ul>
+  <li><strong>Apple Health (HealthKit):</strong> clinical records and health metrics you
+      authorize iOS to share — which may include conditions, allergies, medications,
+      immunizations, lab results, procedures, vital signs, and clinical notes.</li>
+  <li><strong>Health systems (Epic / MyChart):</strong> the same categories of clinical
+      records, retrieved from the health systems you connect, using your own login at
+      that health system. <strong>We never see or store your health system username or
+      password.</strong></li>
+  <li><strong>Health insurers (Patient Access APIs):</strong> clinical records held by your
+      insurer, retrieved the same way, using your own login with the insurer.</li>
+</ul>
+
+<h3>Calendar information</h3>
+<p>If you connect Google Calendar, we request <strong>read-only</strong> access to identify
+medical appointments so we can help you prepare for them. We cannot create, edit, or
+delete your calendar events.</p>
+
+<h3>Information collected automatically</h3>
+<ul>
+  <li><strong>Diagnostic and performance data:</strong> crash reports, error logs, and
+      performance traces, used to find and fix defects.</li>
+  <li><strong>Technical identifiers:</strong> device type, operating system version, app
+      version, and IP address. Our error-monitoring provider receives your IP address and
+      request headers as part of diagnostic reporting.</li>
+</ul>
+
+<h2>4. How we use your information</h2>
+<ul>
+  <li>To build and maintain your personal health record inside Hivata.</li>
+  <li>To generate summaries, timelines, and appointment preparation materials.</li>
+  <li>To help identify patterns that may be relevant to rare and hard-to-diagnose conditions.</li>
+  <li>To operate, secure, troubleshoot, and improve the application.</li>
+  <li>To communicate with you about your account and material changes to this policy.</li>
+</ul>
+<p>We do <strong>not</strong> use your health information to serve advertising, and we do
+not build advertising profiles.</p>
+
+<h2>5. Consent</h2>
+<p>We retrieve records from a health system or insurer only after you affirmatively agree
+to a consent screen that identifies the source, lists the categories of information to be
+retrieved, and states how long your permission lasts. We record the date and the version
+of the disclosure you agreed to. If we materially change that disclosure, we ask you
+again rather than relying on your earlier agreement.</p>
+<p>You can withdraw consent at any time — see Section 8.</p>
+
+<h2>6. Artificial intelligence processing</h2>
+<p>Hivata uses AI models to generate summaries, narratives, and appointment preparation
+materials from your health record.</p>
+<ul>
+  <li>Your health information is transmitted to our AI service provider for the sole
+      purpose of generating output for you.</li>
+  <li>AI-generated content is a <strong>support tool, not medical advice</strong>. It can be
+      incomplete or wrong. Always confirm anything clinically important with a qualified
+      professional.</li>
+  <li>AI processing occurs in the United States.</li>
+</ul>
+
+<h2>7. Who we share information with</h2>
+<p>We do not sell your information. We share it only in these circumstances.</p>
+
+<p><strong>Service providers</strong> who process data on our behalf under contract:</p>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Provider</th><th>Purpose</th><th>Location</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Amazon Web Services</td><td>Cloud hosting, document and database storage</td><td>United States</td></tr>
+    <tr><td>AI service providers</td><td>AI summarization and narrative generation</td><td>United States</td></tr>
+    <tr><td>Sentry</td><td>Error monitoring and performance diagnostics</td><td>United States</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><strong>At your direction:</strong> with people or providers you explicitly choose to
+share with.</p>
+<p><strong>For legal reasons:</strong> when required by law, subpoena, or court order, or to
+protect the rights, safety, or property of our users or the public.</p>
+<p><strong>Business transfers:</strong> if Health Ecosystem PBC is involved in a merger,
+acquisition, or sale of assets, your information may transfer. We will notify you before
+your information becomes subject to a different privacy policy.</p>
+
+<h2>8. Your choices and rights</h2>
+<ul>
+  <li><strong>Disconnect a source.</strong> You may disconnect Apple Health, any health
+      system, any insurer, or Google Calendar at any time. Disconnecting stops future
+      retrieval.</li>
+  <li><strong>Delete your account.</strong> You may request deletion of your account and the
+      health information we hold. We will delete or de-identify it within 30 days, except
+      where retention is required by law.</li>
+  <li><strong>Access and export.</strong> You may request a copy of the information we hold
+      about you.</li>
+  <li><strong>Correct.</strong> You may ask us to correct inaccurate account information.
+      Records retrieved from a health system or insurer must be corrected at the source,
+      since we hold a copy rather than the original.</li>
+</ul>
+<p>To exercise any of these, contact us at
+<a href="mailto:contact@hivatahealth.com">contact@hivatahealth.com</a>.</p>
+<p>Depending on where you live, you may have additional rights under state privacy laws,
+including the right to know, delete, correct, and opt out of certain processing. We honor
+these requests regardless of your state of residence.</p>
+
+<h2>9. Data retention and storage</h2>
+<p>Your information is stored in the United States on infrastructure operated by Amazon
+Web Services. We retain your health information for as long as your account is active.
+After account deletion we remove it within 30 days, except where law requires longer
+retention. Backups are purged on our normal rotation, within 90 days.</p>
+<p>Access tokens for connected health systems and insurers are stored in your device's
+secure keychain, scoped to your account, and are removed when you disconnect or sign out.</p>
+
+<h2>10. Security and breach notification</h2>
+<p>We protect your information with encryption in transit and at rest, authentication on
+every request, per-user access scoping enforced at the data layer, and secure credential
+storage on your device. No system is perfectly secure, and we do not claim otherwise.</p>
+<p>If your identifiable health information is acquired without your authorization, we will
+notify you, and the Federal Trade Commission, as required by the <strong>FTC Health Breach
+Notification Rule</strong> — without unreasonable delay and no later than 60 days after
+discovery. If the breach affects 500 or more people, we will also notify prominent media
+as the Rule requires.</p>
+
+<h2>11. Children</h2>
+<p>Hivata Health is not directed to children under 13, and we do not knowingly collect
+information from them. If you believe a child has provided us information, contact
+<a href="mailto:contact@hivatahealth.com">contact@hivatahealth.com</a> and we will delete it.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>We will post any updated policy at this address with a revised “Last updated” date. If
+the changes are <strong>material</strong> — for example, a new category of data collected, a
+new service provider receiving health data, or a new purpose of use — we will notify you
+in the app or by email before the change takes effect, and where required we will ask for
+your consent again.</p>
+
+<h2>13. Contact us</h2>
+<address>
+  <strong>Health Ecosystem PBC</strong><br>
+  7533 Trillium Blvd<br>
+  Sarasota, Florida 34241<br>
+  United States<br><br>
+  Privacy questions: <a href="mailto:contact@hivatahealth.com">contact@hivatahealth.com</a>
+</address>
+
+<footer>
+  <p>See also the <a href="terms.html">Hivata Health Terms and Conditions</a>.</p>
+</footer>
+
+</main>
+</body>
+</html>
